@@ -1,38 +1,141 @@
 <!doctype html>
-<html lang="pl">
+<html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bartek16194 — Mods & Tools</title>
-<meta name="description" content="Mody do DCS World, dodatki i narzędzia Bartek16194. Projekty, pobieranie i dokumentacja w jednym miejscu.">
+<title>Bartek16194 | Mods & Tools</title>
+<meta name="description" content="DCS World mods, game add-ons and utilities by Bartek16194. Downloads and project documentation.">
 <meta name="theme-color" content="#101513">
 <style>
 :root{color-scheme:dark;--bg:#101513;--panel:#19201c;--line:#354039;--text:#f2f1e9;--muted:#a9b5ab;--accent:#d4ee8c}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:5px}header,main,footer{max-width:1220px;margin:auto;padding:0 32px}header{height:92px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}.brand{font-weight:750;letter-spacing:-.7px;font-size:21px}.brand span{color:var(--accent)}nav{display:flex;align-items:center;gap:25px;font-size:14px}button,input{font:inherit}button{cursor:pointer}button,.button{border:1px solid var(--line);background:transparent;color:var(--text);padding:10px 18px;border-radius:6px;display:inline-block}button:hover,.button:hover{border-color:var(--accent);color:var(--accent)}.primary{background:var(--accent);border-color:var(--accent);color:#15200f;font-weight:650}.primary:hover{color:#15200f;background:#e2f5b5}.hero{padding:90px 0 70px;position:relative;overflow:hidden}.eyebrow{font:12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:2px;color:var(--accent)}h1{font-size:clamp(44px,6.6vw,86px);line-height:1.04;letter-spacing:-4px;max-width:850px;margin:26px 0}h1 em{font-style:normal;color:var(--accent)}.lead{max-width:600px;color:var(--muted);font-size:18px}.hero .button{margin-top:24px}.serial{position:absolute;right:0;top:80px;writing-mode:vertical-rl;font:11px ui-monospace,monospace;letter-spacing:3px;color:var(--muted)}.rule{margin-top:60px;height:7px;background:repeating-linear-gradient(90deg,var(--line) 0,var(--line) 1px,transparent 1px,transparent 17px)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px}h2{font-size:32px;letter-spacing:-1px;margin:0}small,.muted{color:var(--muted)}.toolbar{display:flex;justify-content:space-between;gap:20px;margin:28px 0}.filters{display:flex;flex-wrap:wrap;gap:8px}.filters button{font-size:13px;padding:8px 14px}.filters button[aria-pressed=true]{background:var(--accent);color:#15200f;border-color:var(--accent)}input{background:#19201c;border:1px solid var(--line);border-radius:6px;color:var(--text);padding:10px 14px;min-width:220px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:9px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-3px);border-color:#81936b}.graphic{height:135px;background:radial-gradient(ellipse at 70% 0%,#3b4e37,transparent 75%),repeating-linear-gradient(0deg,transparent 0,transparent 23px,#ffffff05 24px),#1d2821;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}.graphic strong{font:700 38px/1 ui-monospace,monospace;letter-spacing:-2px;color:#d4ee8c}.graphic span{font:11px ui-monospace,monospace;color:#a8b8a0;writing-mode:vertical-rl;letter-spacing:2px}.body{padding:23px;display:flex;flex-direction:column;flex:1}.tag{font:11px ui-monospace,monospace;color:var(--accent);text-transform:uppercase;letter-spacing:1px}h3{font-size:21px;line-height:1.25;margin:13px 0 10px;letter-spacing:-.5px}.body p{font-size:14px;color:var(--muted);margin:0 0 24px}.links{display:flex;flex-wrap:wrap;gap:18px;margin-top:auto;font-size:13px}.links a{border-bottom:1px solid #6f8063;padding-bottom:3px}.links a:hover{color:var(--accent)}.empty{text-align:center;padding:40px;color:var(--muted)}.about{margin:70px 0;padding:35px;border:1px solid var(--line);border-radius:9px;display:grid;grid-template-columns:1fr 2fr;gap:40px}.about p{margin:0;color:var(--muted)}footer{border-top:1px solid var(--line);padding-top:25px;padding-bottom:30px;display:flex;justify-content:space-between;gap:15px;font-size:12px;color:var(--muted)}[hidden]{display:none!important}.skip{position:absolute;top:-60px;left:20px;background:var(--accent);color:#111;padding:10px;z-index:5}.skip:focus{top:10px}@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar{flex-direction:column}.serial{display:none}}@media(max-width:580px){header,main,footer{padding-left:20px;padding-right:20px}header{height:auto;min-height:90px;flex-wrap:wrap;padding-top:20px;padding-bottom:20px}nav{gap:16px}.hero{padding-top:55px}h1{letter-spacing:-2px}.grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column;gap:5px}.about{grid-template-columns:1fr;gap:15px;padding:25px}footer{flex-direction:column}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+
+:root{--bg:#111316;--panel:#191c20;--line:#30353c;--text:#edeef0;--muted:#a3aab4;--accent:#d1d6dd}
+header,main,footer{max-width:1320px}header{height:80px}.brand span{color:#8f9daa}main{padding-top:28px}.section-head{padding:24px 0 0}h2{font-size:26px}.toolbar{margin:22px 0 30px;align-items:center}.filters{gap:4px}.filters button{border:0;border-bottom:2px solid transparent;border-radius:0;padding:13px 20px;font-size:15px}.filters button[aria-pressed=true]{background:transparent;color:var(--text);border-color:#e2e5e9}.grid{display:flex;flex-direction:column;gap:22px}.card{display:grid;grid-template-columns:34% 66%;border-radius:8px;min-height:300px;overflow:hidden}.card:hover{transform:none;border-color:#58616b}.body{padding:30px;order:0}.tag{color:#909ba8;font-size:11px}h3{font-size:29px;margin:17px 0 12px}.body p{font-size:15px;margin-bottom:24px}.graphic{order:1;height:100%;min-height:300px;padding:0;border:0;border-left:1px solid var(--line);background:#222830;overflow:hidden;position:relative;display:grid;place-items:center}.graphic strong{color:#778697;font-size:60px}.graphic img{width:100%;height:100%;position:absolute;object-fit:cover}.graphic img.iskra{object-fit:cover;object-position:center 51%;transform:scale(1.65)}.links{align-items:center;gap:20px}.links a{border-bottom:0}.links .button{padding:10px 16px}.primary{background:#e2e5e9;color:#171a1f;border-color:#e2e5e9}.primary:hover{background:#fff;color:#171a1f}.links button:disabled{opacity:.42;cursor:not-allowed;background:#272c33;border-color:#454d58;color:#c5cbd3}.links button:disabled:hover{color:#c5cbd3;border-color:#454d58}footer{margin-top:42px}input{background:#191c20}.empty{padding:50px}
+@media(max-width:900px){.toolbar{flex-direction:row;align-items:center}.card{grid-template-columns:40% 60%}.body{padding:24px}h3{font-size:25px}}
+@media(max-width:650px){header{height:auto;min-height:75px}main{padding-top:8px}.toolbar{align-items:stretch;flex-direction:column}.filters{flex-wrap:nowrap;overflow-x:auto}.filters button{white-space:nowrap;padding:12px 10px;font-size:13px}.card{display:flex;flex-direction:column}.graphic{order:0;height:210px;min-height:210px;border-left:0;border-bottom:1px solid var(--line)}.body{order:1;min-height:235px}.graphic img.iskra{transform:scale(1.65)}h3{font-size:26px}}
+
+.card.no-photo{display:block;min-height:0}.no-photo .body{min-height:0;padding:28px 30px}.no-photo .body p{max-width:850px}.no-photo .links{margin-top:0}.graphic.app-image img{object-fit:contain;background:#15171a}.graphic img.iskra{transform:none}
+
+.graphic:has(img[alt="TS-11 Iskra"]) img{object-fit:cover;object-position:center 48%;background:#111720}
+
+.footer-links{display:flex;gap:22px;flex-wrap:wrap}.footer-links a:hover,header nav a:hover{color:#fff;text-decoration:underline}header nav{flex-wrap:wrap}@media(max-width:650px){header nav{gap:12px;font-size:12px}footer{flex-wrap:wrap}.footer-links{width:100%}}
 </style>
 </head>
 <body>
-<a href="#projects" class="skip">Przejdź do projektów</a>
-<header><a class="brand" href="./">Bartek16194<span> /</span></a><nav aria-label="Menu"><a href="#projects" data-pl="Projekty" data-en="Projects">Projekty</a><a href="https://github.com/Bartek16194">GitHub ↗</a><button id="language" aria-label="Switch to English">EN</button></nav></header>
+<a href="#projects" class="skip">Skip to projects</a>
+<header><a class="brand" href="./">Bartek16194<span> /</span></a><nav aria-label="Menu"><a href="#projects" data-en="Projects">Projects</a><a href="https://github.com/Bartek16194">GitHub ↗</a><a href="https://discord.com/invite/WbChuSCGHQ" target="_blank" rel="noopener noreferrer">Discord ↗</a><a href="https://buymeacoffee.com/bartek16194" target="_blank" rel="noopener noreferrer">Buy me a coffee ↗</a></nav></header>
 <main>
-<section class="hero"><div class="eyebrow">Independent creator · Flight simulation</div><h1 data-pl="Więcej możliwości.<br><em>W Twoim symulatorze.</em>" data-en="More possibilities.<br><em>In your simulator.</em>">Więcej możliwości.<br><em>W Twoim symulatorze.</em></h1><p class="lead" data-pl="Mody do DCS World, dodatki i narzędzia. Moje projekty w jednym miejscu — wybierz coś dla siebie i wracaj do latania." data-en="DCS World mods, add-ons and utilities. My projects in one place — find something for your setup and get back to flying.">Mody do DCS World, dodatki i narzędzia. Moje projekty w jednym miejscu — wybierz coś dla siebie i wracaj do latania.</p><a class="button primary" href="#projects" data-pl="Przeglądaj projekty ↓" data-en="Explore projects ↓">Przeglądaj projekty ↓</a><div class="serial" aria-hidden="true">BARTEK16194 / MODS & TOOLS</div><div class="rule" aria-hidden="true"></div></section>
-<section id="projects" aria-labelledby="projects-title"><div class="section-head"><div><div class="eyebrow">The collection</div><h2 id="projects-title" data-pl="Projekty" data-en="Projects">Projekty</h2></div><small id="count" aria-live="polite"></small></div><div class="toolbar"><div class="filters" aria-label="Kategorie"></div><input id="search" type="search" aria-label="Szukaj projektów" placeholder="Szukaj projektów…"></div><div id="grid" class="grid"></div><p id="empty" class="empty" hidden data-pl="Brak pasujących projektów." data-en="No matching projects.">Brak pasujących projektów.</p></section>
-<section class="about"><div><div class="eyebrow">Behind the projects</div><h2 data-pl="Cześć, tu Bartek." data-en="Hi, I'm Bartek.">Cześć, tu Bartek.</h2></div><p data-pl="Tworzę mody i narzędzia do symulatorów. Tutaj znajdziesz moje publiczne projekty, odnośniki do wydań i dokumentacji. Wymagania oraz sposób instalacji opisuję osobno w każdym projekcie. Pozostałe repozytoria, w tym forki, są dostępne na moim profilu GitHub." data-en="I create mods and tools for simulators. Here you will find my public projects, releases and documentation. Each project has its own requirements and installation instructions. My other repositories, including forks, are available on my GitHub profile.">Tworzę mody i narzędzia do symulatorów. Tutaj znajdziesz moje publiczne projekty, odnośniki do wydań i dokumentacji. Wymagania oraz sposób instalacji opisuję osobno w każdym projekcie. Pozostałe repozytoria, w tym forki, są dostępne na moim profilu GitHub.</p></section>
-</main><footer><span>© Bartek16194 · Mods & Tools</span><span data-pl="Projekty społecznościowe · Strona niezależna od Eagle Dynamics" data-en="Community projects · Not affiliated with Eagle Dynamics">Projekty społecznościowe · Strona niezależna od Eagle Dynamics</span></footer>
+
+<section id="projects" aria-labelledby="projects-title"><div class="section-head"><div><h2 id="projects-title">DCS World</h2></div><small id="count" aria-live="polite"></small></div><div class="toolbar"><div class="filters" aria-label="Categories"></div><input id="search" type="search" aria-label="Search projects" placeholder="Search projects…"></div><div id="grid" class="grid"></div><p id="empty" class="empty" hidden data-en="No matching projects.">No matching projects.</p></section>
+
+</main><footer><div class="footer-links"><a href="https://discord.com/invite/WbChuSCGHQ" target="_blank" rel="noopener noreferrer">Discord ↗</a><a href="https://buymeacoffee.com/bartek16194" target="_blank" rel="noopener noreferrer">Buy me a coffee ↗</a></div><span>© Bartek16194 · Mods & Tools</span><span data-en="Community projects · Not affiliated with Eagle Dynamics">Community projects · Not affiliated with Eagle Dynamics</span></footer>
 <script>
-const root='https://github.com/Bartek16194/';
 const projects=[
-{title:'NS430 3D Mod',code:'NS430',cat:'dcs',repo:'DCS-NS430-3D-Mod',pl:'Nawigacja NS430 w formie urządzenia 3D w kabinach wybranych samolotów i śmigłowców.',en:'A 3D NS430 navigation unit for the cockpits of selected aircraft and helicopters.',releases:true},
-{title:'Sunvisor Mod',code:'VISOR',cat:'dcs',repo:'DCS-Sunvisor-Mod',pl:'Ruchoma osłona przeciwsłoneczna dla modułów DCS i modów społeczności. Obsługa monitora i VR.',en:'A functional sun visor for DCS modules and community aircraft. Supports monitor and VR views.',releases:true},
-{title:'Carrier Recovery Tool',code:'CASE',cat:'dcs',repo:'DCS-CRT-Carrier-Recovery-Tool',pl:'Dobór CASE na podstawie pogody i zarządzanie oknami podejścia do lotniskowca. Integracja z MOOSE AIRBOSS.',en:'Weather-based CASE recommendations and carrier recovery windows, with MOOSE AIRBOSS integration.',releases:true},
-{title:'DCS Utility Tool',code:'DCS/UT',cat:'tools',repo:'DCS-Utility-Tool',pl:'Aplikacja z interfejsem graficznym do wybierania, instalowania i usuwania modułów DCS World.',en:'A graphical utility for selecting, installing and uninstalling DCS World modules.',releases:true},
-{title:'Honker Asset Pack',code:'HONKER',cat:'dcs',repo:'Honker-Asset-Pack',pl:'Pakiet zasobów Honker. Opis zawartości oraz dostępne pliki znajdziesz w repozytorium projektu.',en:'Honker asset collection. See the project repository for contents and available files.'},
-{title:'KLN89 Modern Windows',code:'KLN89',cat:'tools',repo:'KLN89-Modern-Windows',pl:'Uruchamianie starszego symulatora KLN 89/89B we współczesnym Windows. Poprawki pomocy i skalowania okna.',en:'Modern Windows compatibility for the legacy KLN 89/89B simulator, with help and window scaling fixes.',releases:true},
-{title:'Joystick Media Control',code:'JOY',cat:'tools',repo:'JoystickMediaControl',pl:'Narzędzie JoystickMediaControl. Dokumentacja i dostępne pliki w repozytorium projektu.',en:'JoystickMediaControl utility. Find documentation and available files in the project repository.'},
-{title:'FS25 MFG 5X/6X Unlocker',code:'FS25',cat:'other',repo:'FS25-MFG-5X6X-Unlocker',pl:'Odblokowanie DLSS Multi Frame Generation 5X/6X w Farming Simulator 25 dla kart RTX 40 i RTX 50 oraz limitu FPS.',en:'DLSS Multi Frame Generation 5X/6X and FPS unlocker for Farming Simulator 25 on RTX 40 and RTX 50 GPUs.',releases:true},
-{title:'PZL-130 TC-I Orlik',code:'PZL130',cat:'dev',pl:'Polski samolot szkolny dla DCS World. Projekt w rozwoju — publiczny odnośnik do wydania pojawi się tutaj, gdy będzie dostępny.',en:'A Polish trainer for DCS World. In development — a public release link will appear here when available.'}
+  {
+    "title": "TS-11 Iskra",
+    "code": "TS-11",
+    "cat": "dcs",
+    "image": "assets/iskra-mr.png",
+    "description": "TS-11 Iskra MR module for DCS World, developed by Virtual White-Red Sparks. Currently in development.",
+    "disabled": true,
+    "forum": "https://forum.dcs.world/topic/393330-ts-11-iskra-mr-by-virtual-white-red-sparks"
+  },
+  {
+    "title": "PZL-130 TC-I Orlik",
+    "code": "PZL-130",
+    "cat": "dcs",
+    "image": "assets/orlik.png",
+    "description": "PZL-130 TC-I turboprop trainer for DCS World with a custom flight model, clickable cockpit and simulated aircraft systems. Includes training missions and flight manuals.",
+    "disabled": true
+  },
+  {
+    "title": "NS430 3D Mod",
+    "image": "assets/ns430.png",
+    "code": "NS430",
+    "cat": "dcs",
+    "repo": "DCS-NS430-3D-Mod",
+    "description": "Adds a 3D NS430 navigation unit to supported DCS aircraft and helicopters. Also provides alternative mounting positions in selected cockpits.",
+    "releases": true,
+    "forum": "https://forum.dcs.world/topic/391370-ns430-3d-mod-ic-friendly"
+  },
+  {
+    "title": "Sunvisor Mod",
+    "code": "VISOR",
+    "cat": "dcs",
+    "repo": "DCS-Sunvisor-Mod",
+    "description": "Adds a functional sun visor to DCS aircraft and community modules. Supports monitor and VR use, with configurable visor textures and positions.",
+    "releases": true,
+    "image": "assets/sunvisor.png",
+    "forum": "https://forum.dcs.world/topic/390717-visor-mod-2dvr-ic-friendly"
+  },
+  {
+    "title": "Carrier Recovery Tool",
+    "code": "CASE",
+    "cat": "tools",
+    "repo": "DCS-CRT-Carrier-Recovery-Tool",
+    "description": "DCS mission script that recommends a recovery CASE based on weather and time of day. Integrates with MOOSE AIRBOSS to manage recovery windows and carrier operations.",
+    "releases": true,
+    "image": "assets/carrier.png"
+  },
+  {
+    "title": "DCS Utility Tool",
+    "code": "DCS/UT",
+    "cat": "tools",
+    "repo": "DCS-Utility-Tool",
+    "description": "Windows application for installing and removing DCS World modules through DCS_updater. Organizes modules by type and developer, checks installation results and provides access to logs.",
+    "releases": true,
+    "image": "assets/utility.png"
+  },
+  {
+    "title": "Honker Asset Pack",
+    "code": "HONKER",
+    "cat": "dcs",
+    "repo": "Honker-Asset-Pack",
+    "description": "A collection of driveable Polish military vehicles for DCS World, including the Honker, Rosomak, PT-91 and Leopard 2PL. Uses models, textures and sounds by other creators.",
+    "image": "assets/honker.png",
+    "releases": true
+  },
+  {
+    "title": "KLN89 Modern Windows",
+    "code": "KLN89",
+    "cat": "tools",
+    "repo": "KLN89-Modern-Windows",
+    "description": "Compatibility wrapper for the original KLN 89/89B simulator on modern Windows. Fixes the legacy help-system startup error and adds a resizable window. Requires the original simulator files.",
+    "releases": true,
+    "image": "assets/kln89.png"
+  },
+  {
+    "title": "Joystick Media Control",
+    "code": "JOY",
+    "cat": "tools",
+    "repo": "JoystickMediaControl",
+    "description": "Windows application that maps joystick and throttle buttons to media playback, volume and TeamSpeak 3 controls. Supports multiple controllers and saved profiles.",
+    "releases": true
+  },
+  {
+    "title": "FS25 MFG 5X/6X Unlocker",
+    "code": "FS25",
+    "cat": "other",
+    "repo": "FS25-MFG-5X6X-Unlocker",
+    "description": "Enables 5X and 6X DLSS Multi Frame Generation options in Farming Simulator 25. Includes backup and restore functions. RTX 40-series cards require a separate Ada compatibility mod.",
+    "releases": true
+  }
 ];
-let lang='pl',category='all';try{lang=localStorage.getItem('mods-language')==='en'?'en':'pl'}catch{}
-const labels={all:['Wszystkie','All'],dcs:['DCS World','DCS World'],tools:['Narzędzia','Utilities'],other:['Inne gry','Other games'],dev:['W rozwoju','In development']};
-function render(){const en=lang==='en';document.documentElement.lang=lang;document.querySelectorAll('[data-pl]').forEach(e=>e.innerHTML=e.dataset[lang]);const toggle=document.querySelector('#language');toggle.textContent=en?'PL':'EN';toggle.setAttribute('aria-label',en?'Zmień język na polski':'Switch to English');const search=document.querySelector('#search');search.placeholder=en?'Search projects…':'Szukaj projektów…';search.setAttribute('aria-label',en?'Search projects':'Szukaj projektów');const filters=document.querySelector('.filters');filters.setAttribute('aria-label',en?'Categories':'Kategorie');filters.replaceChildren();Object.entries(labels).forEach(([key,label])=>{const b=document.createElement('button');b.textContent=label[en?1:0];b.setAttribute('aria-pressed',String(category===key));b.onclick=()=>{category=key;render()};filters.append(b)});const query=search.value.toLocaleLowerCase();const found=projects.filter(p=>(category==='all'||category===p.cat)&&`${p.title} ${p[lang]} ${p.code}`.toLocaleLowerCase().includes(query));const grid=document.querySelector('#grid');grid.replaceChildren();for(const p of found){const card=document.createElement('article');card.className='card';card.innerHTML=`<div class="graphic" aria-hidden="true"><strong>${p.code}</strong><span>BARTEK16194</span></div><div class="body"><span class="tag">${labels[p.cat][en?1:0]}</span><h3>${p.title}</h3><p>${p[lang]}</p><div class="links">${p.repo?`<a href="${root+p.repo}">${en?'Project & documentation':'Projekt i dokumentacja'} ↗</a>${p.releases?`<a href="${root+p.repo}/releases">${en?'Releases':'Wydania'} ↓</a>`:''}`:`<span class="muted">${en?'In development':'W rozwoju'}</span>`}</div></div>`;grid.append(card)}document.querySelector('#count').textContent=`${found.length} / ${projects.length}`;document.querySelector('#empty').hidden=found.length>0}
-document.querySelector('#search').addEventListener('input',render);document.querySelector('#language').onclick=()=>{lang=lang==='pl'?'en':'pl';try{localStorage.setItem('mods-language',lang)}catch{}render()};render();
-</script><noscript><p style="padding:32px">Projekty / Projects: <a href="https://github.com/Bartek16194?tab=repositories">GitHub — Bartek16194 ↗</a></p></noscript>
+const root='https://github.com/Bartek16194/';
+let category='dcs';
+const labels={dcs:'DCS World',other:'Other game mods',tools:'Utilities'};
+function render(){
+ const filters=document.querySelector('.filters');filters.replaceChildren();
+ for(const [key,label] of Object.entries(labels)){const b=document.createElement('button');b.textContent=label;b.setAttribute('aria-pressed',String(category===key));b.onclick=()=>{category=key;render()};filters.append(b)}
+ const query=document.querySelector('#search').value.toLowerCase();
+ const found=projects.filter(p=>p.cat===category&&`${p.title} ${p.description}`.toLowerCase().includes(query));
+ const grid=document.querySelector('#grid');grid.replaceChildren();
+ for(const [index,p] of found.entries()){
+  const card=document.createElement('article');card.className='card'+(p.image?'':' no-photo');
+  card.innerHTML=`<div class="body"><span class="tag">${String(index+1).padStart(2,'0')} / ${labels[p.cat]}</span><h3>${p.title}</h3><p>${p.description}</p><div class="links">${p.disabled?'<button disabled>In development</button>':`<a class="button primary" href="${root+p.repo}">Open project ↗</a>${p.releases?`<a href="${root+p.repo}/releases">Downloads ↓</a>`:''}`}${p.forum?`<a class="button" href="${p.forum}" target="_blank" rel="noopener noreferrer">ED Forum ↗</a>`:''}</div></div>${p.image?`<div class="graphic photo ${p.cat==='tools'||['DCS-Utility-Tool','DCS-CRT-Carrier-Recovery-Tool'].includes(p.repo)?'app-image':''}"><img src="${p.image}" alt="${p.title}" loading="lazy"></div>`:''}`;
+  const img=card.querySelector('img');if(img)img.onerror=()=>{img.parentElement.remove();card.classList.add('no-photo')};
+  grid.append(card);
+ }
+ document.querySelector('#projects-title').textContent=labels[category];document.querySelector('#count').textContent=`${found.length} projects`;document.querySelector('#empty').hidden=found.length>0;
+}
+document.querySelector('#search').addEventListener('input',render);render();</script><noscript><p style="padding:32px">Projects: <a href="https://github.com/Bartek16194?tab=repositories">GitHub | Bartek16194 ↗</a></p></noscript>
 </body></html>
